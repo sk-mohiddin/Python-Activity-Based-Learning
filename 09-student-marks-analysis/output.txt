@@ -1,0 +1,121 @@
+Test 1: Three students, three subjects
+Number of students: 3
+Number of subjects: 3
+Student 1, subject 1 marks: 80
+Student 1, subject 2 marks: 70
+Student 1, subject 3 marks: 90
+Student 2, subject 1 marks: 60
+Student 2, subject 2 marks: 50
+Student 2, subject 3 marks: 40
+Student 3, subject 1 marks: 90
+Student 3, subject 2 marks: 95
+Student 3, subject 3 marks: 85
+
+--- MARKS MATRIX ---
+[80, 70, 90]
+[60, 50, 40]
+[90, 95, 85]
+
+--- STUDENT TOTALS AND AVERAGES ---
+Student 1  Total: 240  Average: 80.00
+Student 2  Total: 150  Average: 50.00
+Student 3  Total: 270  Average: 90.00
+
+Top Performer: Student 3 (Average: 90.00)
+
+Low average limit: 75
+
+--- SUBJECT AVERAGES ---
+Subject 1 Average: 76.67 
+Subject 2 Average: 71.67 <- Low Performance Subject!
+Subject 3 Average: 71.67 <- Low Performance Subject!
+
+Test 2: Tie for top performer
+Number of students: 2
+Number of subjects: 2
+Student 1, subject 1 marks: 80
+Student 1, subject 2 marks: 60
+Student 2, subject 1 marks: 70
+Student 2, subject 2 marks: 70
+
+--- MARKS MATRIX ---
+[80, 60]
+[70, 70]
+
+--- STUDENT TOTALS AND AVERAGES ---
+Student 1  Total: 140  Average: 70.00
+Student 2  Total: 140  Average: 70.00
+
+Top Performer: Student 1 (Average: 70.00)
+
+Low average limit: 70
+
+--- SUBJECT AVERAGES ---
+Subject 1 Average: 75.00 
+Subject 2 Average: 65.00 <- Low Performance Subject!
+
+Test 3: One student, one subject
+Number of students: 1
+Number of subjects: 1
+Student 1, subject 1 marks: 55
+
+--- MARKS MATRIX ---
+[55]
+
+--- STUDENT TOTALS AND AVERAGES ---
+Student 1  Total: 55  Average: 55.00
+
+Top Performer: Student 1 (Average: 55.00)
+
+Low average limit: 60
+
+--- SUBJECT AVERAGES ---
+Subject 1 Average: 55.00 <- Low Performance Subject!
+
+Test 4: Subject average equal to the limit
+Number of students: 2
+Number of subjects: 2
+Student 1, subject 1 marks: 60
+Student 1, subject 2 marks: 80
+Student 2, subject 1 marks: 60
+Student 2, subject 2 marks: 80
+
+--- MARKS MATRIX ---
+[60, 80]
+[60, 80]
+
+--- STUDENT TOTALS AND AVERAGES ---
+Student 1  Total: 140  Average: 70.00
+Student 2  Total: 140  Average: 70.00
+
+Top Performer: Student 1 (Average: 70.00)
+
+Low average limit: 60
+
+--- SUBJECT AVERAGES ---
+Subject 1 Average: 60.00 
+Subject 2 Average: 80.00 
+
+Test 5: Zero students (limitation)
+Number of students: 0
+Number of subjects: 3
+
+--- MARKS MATRIX ---
+
+--- STUDENT TOTALS AND AVERAGES ---
+Traceback (most recent call last):
+  ...
+ValueError: max() iterable argument is empty
+
+Test 6: Zero subjects (limitation)
+Number of students: 2
+Number of subjects: 0
+
+--- MARKS MATRIX ---
+[]
+[]
+
+--- STUDENT TOTALS AND AVERAGES ---
+Traceback (most recent call last):
+  ...
+ZeroDivisionError: division by zero

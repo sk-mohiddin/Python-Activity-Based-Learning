@@ -1,0 +1,88 @@
+Test 1: Three days, one at the limit
+Number of days: 3
+Acceptable wastage %: 10
+
+Day 1 meals prepared: 100
+Meals served: 95
+Leftover: 5, Wastage: 5.00%
+Status: Acceptable wastage
+
+Day 2 meals prepared: 200
+Meals served: 170
+Leftover: 30, Wastage: 15.00%
+Status: Excessive food wastage!
+
+Day 3 meals prepared: 150
+Meals served: 135
+Leftover: 15, Wastage: 10.00%
+Status: Acceptable wastage
+
+----- FINAL REPORT -----
+Total prepared: 450
+Total served: 400
+Total leftover: 50
+Overall wastage: 11.11%
+
+Test 2: No wastage
+Number of days: 1
+Acceptable wastage %: 5
+
+Day 1 meals prepared: 50
+Meals served: 50
+Leftover: 0, Wastage: 0.00%
+Status: Acceptable wastage
+
+----- FINAL REPORT -----
+Total prepared: 50
+Total served: 50
+Total leftover: 0
+Overall wastage: 0.00%
+
+Test 3: Everything wasted
+Number of days: 1
+Acceptable wastage %: 20
+
+Day 1 meals prepared: 80
+Meals served: 0
+Leftover: 80, Wastage: 100.00%
+Status: Excessive food wastage!
+
+----- FINAL REPORT -----
+Total prepared: 80
+Total served: 0
+Total leftover: 80
+Overall wastage: 100.00%
+
+Test 4: Zero days
+Number of days: 0
+Acceptable wastage %: 10
+
+----- FINAL REPORT -----
+Total prepared: 0
+Total served: 0
+Total leftover: 0
+
+Test 5: Served more than prepared (limitation)
+Number of days: 1
+Acceptable wastage %: 5
+
+Day 1 meals prepared: 100
+Meals served: 110
+Leftover: -10, Wastage: -10.00%
+Status: Acceptable wastage
+
+----- FINAL REPORT -----
+Total prepared: 100
+Total served: 110
+Total leftover: -10
+Overall wastage: -10.00%
+
+Test 6: Zero meals prepared (limitation)
+Number of days: 1
+Acceptable wastage %: 5
+
+Day 1 meals prepared: 0
+Meals served: 0
+Traceback (most recent call last):
+  ...
+ZeroDivisionError: division by zero

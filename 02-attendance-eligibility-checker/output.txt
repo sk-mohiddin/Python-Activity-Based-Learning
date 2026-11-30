@@ -1,0 +1,101 @@
+Test Case 1: Output
+Classes attended: 40
+Total classes conducted: 50
+Eligibility percentage: 75
+
+Current Attendance: 80.00%
+Status: Eligible
+
+Test Case 2: Output
+Classes attended: 30
+Total classes conducted: 50
+Eligibility percentage: 75
+
+Current Attendance: 60.00%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: 30 classes
+90% attendance: 50 classes
+80% attendance: 150 classes
+
+Test Case 3: Output
+Classes attended: 32
+Total classes conducted: 50
+Eligibility percentage: 75
+
+Current Attendance: 64.00%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: 22 classes
+90% attendance: 37 classes
+80% attendance: 110 classes
+
+Test Case 4: Output
+Classes attended: 30
+Total classes conducted: 40
+Eligibility percentage: 75
+
+Current Attendance: 75.00%
+Status: Eligible
+
+Test Case 5: Output
+Classes attended: 20
+Total classes conducted: 30
+Eligibility percentage: 80
+
+Current Attendance: 66.67%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: 20 classes
+90% attendance: 40 classes
+80% attendance: Cannot reach threshold
+
+Test Case 6: Output
+Classes attended: 40
+Total classes conducted: 50
+Eligibility percentage: 90
+
+Current Attendance: 80.00%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: 50 classes
+90% attendance: Cannot reach threshold
+80% attendance: Cannot reach threshold
+
+Test Case 7: Output
+Classes attended: 60
+Total classes conducted: 50
+Eligibility percentage: 75
+Invalid input. Enter again.
+Classes attended: 30
+Total classes conducted: 50
+Eligibility percentage: 120
+Invalid input. Enter again.
+Classes attended: 30
+Total classes conducted: 50
+Eligibility percentage: 75
+
+Current Attendance: 60.00%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: 30 classes
+90% attendance: 50 classes
+80% attendance: 150 classes
+
+Test Case 8: Output
+Classes attended: 49
+Total classes conducted: 50
+Eligibility percentage: 100
+
+Current Attendance: 98.00%
+Status: Not Eligible
+
+Classes needed at each future attendance rate:
+100% attendance: Cannot reach threshold
+90% attendance: Cannot reach threshold
+80% attendance: Cannot reach threshold

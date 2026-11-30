@@ -1,0 +1,52 @@
+Test Case 1: Output
+Units for Jan: 80
+Jan bill: 198.00
+Units for Feb: 150
+Feb bill: 417.50
+Units for Mar: 250
+Mar bill: 837.50
+Units for Apr: 350
+Apr bill: 1467.50
+Units for May: 100
+May bill: 240.00
+Units for Jun: 450
+Jun bill: 2202.50
+
+Average bill: 893.83
+Mar: unusual increase
+Apr: unusual increase
+Jun: unusual increase
+
+Test Case 2: Output
+Units for Jan: 120
+Jan bill: 323.00
+Units for Feb: 120
+Feb bill: 323.00
+Units for Mar: 120
+Mar bill: 323.00
+Units for Apr: 120
+Apr bill: 323.00
+Units for May: 120
+May bill: 323.00
+Units for Jun: 120
+Jun bill: 323.00
+
+Average bill: 323.00
+
+Test Case 3: Output
+Units for Jan: 0
+Jan bill: 30.00
+Units for Feb: 300
+Feb bill: 1100.00
+Units for Mar: 301
+Mar bill: 1107.35
+Units for Apr: 100
+Apr bill: 240.00
+Units for May: 200
+May bill: 575.00
+Units for Jun: 101
+Jun bill: 263.15
+
+Average bill: 552.58
+Feb: unusual increase
+May: unusual increase

@@ -1,0 +1,111 @@
+Test Case 1: Output
+Employee name: Asha Reddy
+Employee ID: E101
+Basic salary: 12000
+Allowances: 3000
+Overtime hours: 5
+Overtime rate per hour: 100
+Incentives: 1000
+
+===== SALARY STATEMENT =====
+Employee : Asha Reddy (ID: E101)
+Gross Salary : 16500.00
+Income Tax   : 0.00
+PF Deduction : 1440.00
+Net Salary   : 15060.00
+
+Test Case 2: Output
+Employee name: Ravi Teja
+Employee ID: E102
+Basic salary: 20000
+Allowances: 5000
+Overtime hours: 10
+Overtime rate per hour: 200
+Incentives: 3000
+
+===== SALARY STATEMENT =====
+Employee : Ravi Teja (ID: E102)
+Gross Salary : 30000.00
+Income Tax   : 500.00
+PF Deduction : 2400.00
+Net Salary   : 27100.00
+
+Test Case 3: Output
+Employee name: Sana Khan
+Employee ID: E103
+Basic salary: 30000
+Allowances: 10000
+Overtime hours: 10
+Overtime rate per hour: 300
+Incentives: 5000
+
+===== SALARY STATEMENT =====
+Employee : Sana Khan (ID: E103)
+Gross Salary : 48000.00
+Income Tax   : 1800.00
+PF Deduction : 3600.00
+Net Salary   : 42600.00
+
+Test Case 4: Output
+Employee name: Mohan Das
+Employee ID: E104
+Basic salary: 50000
+Allowances: 20000
+Overtime hours: 20
+Overtime rate per hour: 500
+Incentives: 10000
+
+===== SALARY STATEMENT =====
+Employee : Mohan Das (ID: E104)
+Gross Salary : 90000.00
+Income Tax   : 7000.00
+PF Deduction : 6000.00
+Net Salary   : 77000.00
+
+Test Case 5: Output
+Employee name: Divya Nair
+Employee ID: E105
+Basic salary: 15000
+Allowances: 3000
+Overtime hours: 0
+Overtime rate per hour: 150
+Incentives: 2000
+
+===== SALARY STATEMENT =====
+Employee : Divya Nair (ID: E105)
+Gross Salary : 20000.00
+Income Tax   : 0.00
+PF Deduction : 1800.00
+Net Salary   : 18200.00
+
+Test Case 6: Output
+Employee name: Karan Singh
+Employee ID: E106
+Basic salary: 25000
+Allowances: 10000
+Overtime hours: 10
+Overtime rate per hour: 100
+Incentives: 4000
+
+===== SALARY STATEMENT =====
+Employee : Karan Singh (ID: E106)
+Gross Salary : 40000.00
+Income Tax   : 1000.00
+PF Deduction : 3000.00
+Net Salary   : 36000.00
+
+Test Case 7: Output
+Employee name: Meena Iyer
+Employee ID: E107
+Basic salary: 40000
+Allowances: 20000
+Overtime hours: 20
+Overtime rate per hour: 250
+Incentives: 5000
+
+===== SALARY STATEMENT =====
+Employee : Meena Iyer (ID: E107)
+Gross Salary : 70000.00
+Income Tax   : 4000.00
+PF Deduction : 4800.00
+Net Salary   : 61200.00

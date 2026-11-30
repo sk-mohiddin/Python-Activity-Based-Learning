@@ -1,0 +1,105 @@
+Test Case 1: Output
+Patient name: Ravi Kumar
+Patient ID: P101
+Age: 45
+Consultation charges: 500
+Diagnostic charges: 1000
+Treatment charges: 1500
+
+===== HOSPITAL BILL =====
+Patient : Ravi Kumar (ID: P101), Age 45
+Total        : 3000.00
+Concession   : 0.00
+Final Bill   : 3000.00
+Category     : Low Billing Category
+
+Test Case 2: Output
+Patient name: Anita Rao
+Patient ID: P102
+Age: 65
+Consultation charges: 2000
+Diagnostic charges: 3000
+Treatment charges: 5000
+
+===== HOSPITAL BILL =====
+Patient : Anita Rao (ID: P102), Age 65
+Total        : 10000.00
+Concession   : 1500.00
+Final Bill   : 8500.00
+Category     : Medium Billing Category
+
+Test Case 3: Output
+Patient name: Suresh Babu
+Patient ID: P103
+Age: 59
+Consultation charges: 4000
+Diagnostic charges: 3000
+Treatment charges: 3000
+
+===== HOSPITAL BILL =====
+Patient : Suresh Babu (ID: P103), Age 59
+Total        : 10000.00
+Concession   : 1000.00
+Final Bill   : 9000.00
+Category     : Medium Billing Category
+
+Test Case 4: Output
+Patient name: Meena Iyer
+Patient ID: P104
+Age: 30
+Consultation charges: 10000
+Diagnostic charges: 15000
+Treatment charges: 5000
+
+===== HOSPITAL BILL =====
+Patient : Meena Iyer (ID: P104), Age 30
+Total        : 30000.00
+Concession   : 3000.00
+Final Bill   : 27000.00
+Category     : High Billing Category
+
+Test Case 5: Output
+Patient name: Karan Singh
+Patient ID: P105
+Age: 50
+Consultation charges: 1000
+Diagnostic charges: -200
+Cannot be negative. Enter again: 2000
+Treatment charges: 1500
+
+===== HOSPITAL BILL =====
+Patient : Karan Singh (ID: P105), Age 50
+Total        : 4500.00
+Concession   : 0.00
+Final Bill   : 4500.00
+Category     : Low Billing Category
+
+Test Case 6: Output
+Patient name: Divya Nair
+Patient ID: P106
+Age: 30
+Consultation charges: 2000
+Diagnostic charges: 2000
+Treatment charges: 1000
+
+===== HOSPITAL BILL =====
+Patient : Divya Nair (ID: P106), Age 30
+Total        : 5000.00
+Concession   : 0.00
+Final Bill   : 5000.00
+Category     : Low Billing Category
+
+Test Case 7: Output
+Patient name: Prakash Rao
+Patient ID: P107
+Age: 60
+Consultation charges: 1000
+Diagnostic charges: 1000
+Treatment charges: 1000
+
+===== HOSPITAL BILL =====
+Patient : Prakash Rao (ID: P107), Age 60
+Total        : 3000.00
+Concession   : 450.00
+Final Bill   : 2550.00
+Category     : Low Billing Category

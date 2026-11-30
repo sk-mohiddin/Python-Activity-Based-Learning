@@ -1,0 +1,144 @@
+Test Case 1: Output
+Journey distance (km): 300
+Reserve fuel %: 10
+Number of vehicles: 3
+
+Vehicle 1 name: Car
+Mileage (km/l): 15
+Fuel price per litre: 100
+Tank capacity (l): 40
+Available fuel (l): 30
+Fuel: 20.00 l, with reserve: 22.00 l, cost: Rs.2000.00
+Status: Feasible
+
+Vehicle 2 name: Bike
+Mileage (km/l): 40
+Fuel price per litre: 100
+Tank capacity (l): 10
+Available fuel (l): 10
+Fuel: 7.50 l, with reserve: 8.25 l, cost: Rs.750.00
+Status: Feasible
+
+Vehicle 3 name: Truck
+Mileage (km/l): 8
+Fuel price per litre: 90
+Tank capacity (l): 60
+Available fuel (l): 50
+Fuel: 37.50 l, with reserve: 41.25 l, cost: Rs.3375.00
+Status: Feasible
+
+Best vehicle: Bike (Rs.750.00)
+
+Test Case 2: Output
+Journey distance (km): 500
+Reserve fuel %: 20
+Number of vehicles: 2
+
+Vehicle 1 name: Scooter
+Mileage (km/l): 50
+Fuel price per litre: 100
+Tank capacity (l): 8
+Available fuel (l): 20
+Fuel: 10.00 l, with reserve: 12.00 l, cost: Rs.1000.00
+Status: Not feasible
+
+Vehicle 2 name: Car
+Mileage (km/l): 25
+Fuel price per litre: 100
+Tank capacity (l): 40
+Available fuel (l): 40
+Fuel: 20.00 l, with reserve: 24.00 l, cost: Rs.2000.00
+Status: Feasible
+
+Best vehicle: Car (Rs.2000.00)
+
+Test Case 3: Output
+Journey distance (km): 200
+Reserve fuel %: 10
+Number of vehicles: 2
+
+Vehicle 1 name: Van
+Mileage (km/l): 10
+Fuel price per litre: 95
+Tank capacity (l): 50
+Available fuel (l): 15
+Fuel: 20.00 l, with reserve: 22.00 l, cost: Rs.1900.00
+Status: Not feasible
+
+Vehicle 2 name: Car
+Mileage (km/l): 20
+Fuel price per litre: 100
+Tank capacity (l): 30
+Available fuel (l): 30
+Fuel: 10.00 l, with reserve: 11.00 l, cost: Rs.1000.00
+Status: Feasible
+
+Best vehicle: Car (Rs.1000.00)
+
+Test Case 4: Output
+Journey distance (km): 400
+Reserve fuel %: 25
+Number of vehicles: 2
+
+Vehicle 1 name: TruckA
+Mileage (km/l): 10
+Fuel price per litre: 100
+Tank capacity (l): 30
+Available fuel (l): 40
+Fuel: 40.00 l, with reserve: 50.00 l, cost: Rs.4000.00
+Status: Not feasible
+
+Vehicle 2 name: TruckB
+Mileage (km/l): 20
+Fuel price per litre: 100
+Tank capacity (l): 30
+Available fuel (l): 20
+Fuel: 20.00 l, with reserve: 25.00 l, cost: Rs.2000.00
+Status: Not feasible
+
+No vehicle is feasible for this journey.
+
+Test Case 5: Output
+Journey distance (km): 200
+Reserve fuel %: 25
+Number of vehicles: 1
+
+Vehicle 1 name: Car
+Mileage (km/l): 10
+Fuel price per litre: 100
+Tank capacity (l): 25
+Available fuel (l): 25
+Fuel: 20.00 l, with reserve: 25.00 l, cost: Rs.2000.00
+Status: Feasible
+
+Best vehicle: Car (Rs.2000.00)
+
+Test Case 6: Output
+Journey distance (km): 100
+Reserve fuel %: 0
+Number of vehicles: 2
+
+Vehicle 1 name: Alpha
+Mileage (km/l): 20
+Fuel price per litre: 100
+Tank capacity (l): 20
+Available fuel (l): 20
+Fuel: 5.00 l, with reserve: 5.00 l, cost: Rs.500.00
+Status: Feasible
+
+Vehicle 2 name: Beta
+Mileage (km/l): 10
+Fuel price per litre: 50
+Tank capacity (l): 20
+Available fuel (l): 20
+Fuel: 10.00 l, with reserve: 10.00 l, cost: Rs.500.00
+Status: Feasible
+
+Best vehicle: Alpha (Rs.500.00)
+
+Test Case 7: Output
+Journey distance (km): 100
+Reserve fuel %: 10
+Number of vehicles: 0
+
+No vehicle is feasible for this journey.

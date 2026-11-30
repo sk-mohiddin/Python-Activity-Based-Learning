@@ -1,0 +1,162 @@
+Test 1: Two appliances, one week
+Number of appliances: 2
+
+Appliance name: Fan
+Units for day 1: 2
+Units for day 2: 2
+Units for day 3: 2
+Units for day 4: 2
+Units for day 5: 2
+Units for day 6: 2
+Units for day 7: 2
+
+Appliance name: AC
+Units for day 1: 5
+Units for day 2: 6
+Units for day 3: 5
+Units for day 4: 4
+Units for day 5: 7
+Units for day 6: 6
+Units for day 7: 5
+
+Daily consumption limit: 8
+Weekly appliance limit: 30
+
+--- WEEKLY CONSUMPTION MATRIX ---
+Fan [2.0, 2.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+AC [5.0, 6.0, 5.0, 4.0, 7.0, 6.0, 5.0]
+
+--- APPLIANCE TOTALS ---
+Fan Weekly total: 14.0 units 
+AC Weekly total: 38.0 units <- Exceeds weekly limit!
+
+--- DAILY TOTALS ---
+Day 1 Total: 7.0 units 
+Day 2 Total: 8.0 units 
+Day 3 Total: 7.0 units 
+Day 4 Total: 6.0 units 
+Day 5 Total: 9.0 units <- Daily limit exceeded!
+Day 6 Total: 8.0 units 
+Day 7 Total: 7.0 units 
+
+Test 2: Totals exactly equal to the limits
+Number of appliances: 1
+
+Appliance name: Heater
+Units for day 1: 3
+Units for day 2: 3
+Units for day 3: 3
+Units for day 4: 3
+Units for day 5: 3
+Units for day 6: 3
+Units for day 7: 3
+
+Daily consumption limit: 3
+Weekly appliance limit: 21
+
+--- WEEKLY CONSUMPTION MATRIX ---
+Heater [3.0, 3.0, 3.0, 3.0, 3.0, 3.0, 3.0]
+
+--- APPLIANCE TOTALS ---
+Heater Weekly total: 21.0 units 
+
+--- DAILY TOTALS ---
+Day 1 Total: 3.0 units 
+Day 2 Total: 3.0 units 
+Day 3 Total: 3.0 units 
+Day 4 Total: 3.0 units 
+Day 5 Total: 3.0 units 
+Day 6 Total: 3.0 units 
+Day 7 Total: 3.0 units 
+
+Test 3: Mixed flags, one appliance
+Number of appliances: 1
+
+Appliance name: Oven
+Units for day 1: 4
+Units for day 2: 0
+Units for day 3: 6
+Units for day 4: 0
+Units for day 5: 5
+Units for day 6: 0
+Units for day 7: 7
+
+Daily consumption limit: 5
+Weekly appliance limit: 20
+
+--- WEEKLY CONSUMPTION MATRIX ---
+Oven [4.0, 0.0, 6.0, 0.0, 5.0, 0.0, 7.0]
+
+--- APPLIANCE TOTALS ---
+Oven Weekly total: 22.0 units <- Exceeds weekly limit!
+
+--- DAILY TOTALS ---
+Day 1 Total: 4.0 units 
+Day 2 Total: 0.0 units 
+Day 3 Total: 6.0 units <- Daily limit exceeded!
+Day 4 Total: 0.0 units 
+Day 5 Total: 5.0 units 
+Day 6 Total: 0.0 units 
+Day 7 Total: 7.0 units <- Daily limit exceeded!
+
+Test 4: Decimal units
+Number of appliances: 2
+
+Appliance name: TV
+Units for day 1: 1.5
+Units for day 2: 2.5
+Units for day 3: 0.5
+Units for day 4: 1
+Units for day 5: 1.5
+Units for day 6: 2
+Units for day 7: 3
+
+Appliance name: Laptop
+Units for day 1: 0.1
+Units for day 2: 0.2
+Units for day 3: 0.3
+Units for day 4: 0.1
+Units for day 5: 0.2
+Units for day 6: 0.3
+Units for day 7: 0.1
+
+Daily consumption limit: 3
+Weekly appliance limit: 10
+
+--- WEEKLY CONSUMPTION MATRIX ---
+TV [1.5, 2.5, 0.5, 1.0, 1.5, 2.0, 3.0]
+Laptop [0.1, 0.2, 0.3, 0.1, 0.2, 0.3, 0.1]
+
+--- APPLIANCE TOTALS ---
+TV Weekly total: 12.0 units <- Exceeds weekly limit!
+Laptop Weekly total: 1.3 units 
+
+--- DAILY TOTALS ---
+Day 1 Total: 1.6 units 
+Day 2 Total: 2.7 units 
+Day 3 Total: 0.8 units 
+Day 4 Total: 1.1 units 
+Day 5 Total: 1.7 units 
+Day 6 Total: 2.3 units 
+Day 7 Total: 3.1 units <- Daily limit exceeded!
+
+Test 5: Zero appliances
+Number of appliances: 0
+
+Daily consumption limit: 10
+Weekly appliance limit: 50
+
+--- WEEKLY CONSUMPTION MATRIX ---
+
+--- APPLIANCE TOTALS ---
+
+--- DAILY TOTALS ---
+
+Test 6: Non-numeric units (limitation)
+Number of appliances: 1
+
+Appliance name: Fan
+Units for day 1: abc
+Traceback (most recent call last):
+  ...
+ValueError: could not convert string to float: 'abc'

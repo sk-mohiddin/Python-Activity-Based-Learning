@@ -1,0 +1,55 @@
+Test 1: One household in each slab, plus penalty
+Number of households: 3
+
+Household 1 water consumption: 80
+Water bill: Rs. 210
+
+Household 2 water consumption: 150
+Water bill: Rs. 450
+
+Household 3 water consumption: 300
+Excessive usage! Penalty added.
+Water bill: Rs. 1350
+
+Highest consumption: 300 units (Household 3)
+Status: Excessive water usage detected
+
+Test 2: Penalty boundary (exactly 250 is not penalised)
+Number of households: 2
+
+Household 1 water consumption: 250
+Water bill: Rs. 950
+
+Household 2 water consumption: 100
+Water bill: Rs. 250
+
+Highest consumption: 250 units (Household 1)
+Status: Consumption within limit
+
+Test 3: Just above the penalty limit
+Number of households: 1
+
+Household 1 water consumption: 251
+Excessive usage! Penalty added.
+Water bill: Rs. 1056
+
+Highest consumption: 251 units (Household 1)
+Status: Excessive water usage detected
+
+Test 4: Slab boundary (200 units)
+Number of households: 1
+
+Household 1 water consumption: 200
+Water bill: Rs. 650
+
+Highest consumption: 200 units (Household 1)
+Status: Consumption within limit
+
+Test 5: Zero consumption (edge case)
+Number of households: 1
+
+Household 1 water consumption: 0
+Water bill: Rs. 50
+
+Highest consumption: 0 units (Household 0)
+Status: Consumption within limit

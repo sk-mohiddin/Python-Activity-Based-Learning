@@ -1,0 +1,68 @@
+Test 1: Hollow diamond, size 4
+1) Hollow diamond  2) Filled diamond: 1
+Size (1-50): 4
+      1
+    2   2
+  3       3
+4           4
+  3       3
+    2   2
+      1
+
+Test 2: Filled diamond, size 4
+1) Hollow diamond  2) Filled diamond: 2
+Size (1-50): 4
+      1
+    1 2 1
+  1 2 3 2 1
+1 2 3 4 3 2 1
+  1 2 3 2 1
+    1 2 1
+      1
+
+Test 3: Smallest size (hollow, size 1)
+1) Hollow diamond  2) Filled diamond: 1
+Size (1-50): 1
+1
+
+Test 4: Invalid choice and sizes re-prompted
+1) Hollow diamond  2) Filled diamond: 3
+Enter 1 or 2: 1
+Size (1-50): 0
+Size must be 1-50. Enter again: 51
+Size must be 1-50. Enter again: 3
+    1
+  2   2
+3       3
+  2   2
+    1
+
+Test 5: Filled, size 10 (two-digit alignment)
+1) Hollow diamond  2) Filled diamond: 2
+Size (1-50): 10
+                            1
+                         1  2  1
+                      1  2  3  2  1
+                   1  2  3  4  3  2  1
+                1  2  3  4  5  4  3  2  1
+             1  2  3  4  5  6  5  4  3  2  1
+          1  2  3  4  5  6  7  6  5  4  3  2  1
+       1  2  3  4  5  6  7  8  7  6  5  4  3  2  1
+    1  2  3  4  5  6  7  8  9  8  7  6  5  4  3  2  1
+ 1  2  3  4  5  6  7  8  9 10  9  8  7  6  5  4  3  2  1
+    1  2  3  4  5  6  7  8  9  8  7  6  5  4  3  2  1
+       1  2  3  4  5  6  7  8  7  6  5  4  3  2  1
+          1  2  3  4  5  6  7  6  5  4  3  2  1
+             1  2  3  4  5  6  5  4  3  2  1
+                1  2  3  4  5  4  3  2  1
+                   1  2  3  4  3  2  1
+                      1  2  3  2  1
+                         1  2  1
+                            1
+
+Test 6: Non-numeric size (limitation)
+1) Hollow diamond  2) Filled diamond: 1
+Size (1-50): abc
+Traceback (most recent call last):
+  ...
+ValueError: invalid literal for int() with base 10: 'abc'
